@@ -9,9 +9,9 @@
       content="E-Creates is Ethan's robotics, CAD, electronics, software, and 3D printing portfolio, showing practical prototypes including Buddi and Panzer."
     />
     <meta name="author" content="Ethan" />
-    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
-    <link rel="apple-touch-icon" sizes="192x192" href="/assets/favicon-192.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="assets/favicon-192.png" />
     <meta property="og:title" content="E-Creates | Robotics and Product Portfolio" />
     <meta
       property="og:description"
@@ -42,59 +42,299 @@
       }
     </script>
     <script src="theme.js"></script>
+    <link rel="preload" href="assets/pixel/walk.svg" as="image" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="region.css" />
   </head>
 
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
-      <div class="container nav">
-        <a class="logo" href="index.html" aria-label="E-Creates Home">
-          <img src="assets/ec.png" alt="E-Creates logo" class="logo-img" />
-          <span>E-Creates</span>
+      <div class="nav">
+        <a class="location panel" href="index.html" aria-label="E-Creates Village home">
+          <img src="assets/pixel/grove.svg" width="40" height="40" alt="" />
+          E-Creates Village
         </a>
-
         <div class="nav-actions">
-          <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme" hidden>
-            <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13.5A8.5 8.5 0 0 1 10.5 3.5 8.5 8.5 0 1 0 20.5 13.5Z" /></svg>
-            <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" /></svg>
+          <button class="sound-toggle panel" type="button" aria-label="Sound effects" title="Turn on sound effects" aria-pressed="false" hidden></button>
+          <button class="theme-toggle panel" type="button" aria-label="Switch to dark theme" hidden></button>
+          <button class="nav-toggle panel" type="button" aria-expanded="false" aria-controls="primary-navigation" hidden>
+            <img src="assets/pixel/backpack.svg" width="26" height="26" alt="" /> Menu
           </button>
-          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" hidden>Menu <span aria-hidden="true">+</span></button>
         </div>
-        <nav class="nav-links" id="primary-navigation" aria-label="Primary">
-          <a href="index.html#projects">Projects</a>
-          <a href="index.html#prints">3D Prints</a>
-          <a href="services.html">Services</a>
-          <a href="about.html">About</a>
-          <a class="nav-contact" href="about.html#contact">Get in touch <span aria-hidden="true">&rarr;</span></a>
+        <nav class="nav-links panel" id="primary-navigation" aria-label="Village menu">
+          <a href="index.html"><img src="assets/pixel/grove.svg" alt="" />Village map</a>
+          <a href="about.html"><img src="assets/pixel/face.svg" alt="" />About</a>
+          <a href="index.html#projects"><img src="assets/pixel/robot.svg" alt="" />Projects</a>
+          <a href="index.html#skills"><img src="assets/pixel/skills.svg" alt="" />Skills</a>
+          <a href="services.html"><img src="assets/pixel/service.svg" alt="" />Services</a>
+          <a href="index.html#prints"><img src="assets/pixel/cube.svg" alt="" />3D Prints</a>
+          <a href="about.html#contact"><img src="assets/pixel/letter.svg" alt="" />Contact</a>
         </nav>
       </div>
     </header>
 
     <main id="main-content" class="prototype-page">
-      <section id="home" class="hero">
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow">Independent design &amp; engineering</p>
-            <h1>Ideas made real.<br /><span>One layer at a time.</span></h1>
-            <p class="hero-subtitle">Exploring what comes next through robotics, thoughtful design, and hands-on prototyping.</p>
-            <div class="hero-actions">
-              <a class="btn primary" href="#projects">Explore my work <span aria-hidden="true">&rarr;</span></a>
-              <a class="hero-text-link" href="about.html">Meet Ethan <span aria-hidden="true">&rarr;</span></a>
-            </div>
+      <section id="home" class="region-home" aria-label="E-Creates Village">
+        <h1 class="sr-only">Explore Ethan’s robotics and design portfolio</h1>
+        <nav class="world-map" aria-label="Village buildings">
+          <picture>
+            <source media="(max-aspect-ratio: 1/1)" srcset="assets/coast-mobile.png" />
+            <img class="landscape" src="assets/coast.png" width="640" height="360" fetchpriority="high" alt="Six seaside cottages connected by paths through a pine forest" />
+          </picture>
+          <a class="place about" href="about.html" data-hint="Meet the maker behind E-Creates.">
+            <span class="sign"><img src="assets/pixel/face.svg" alt="" />About</span>
+          </a>
+          <a class="place projects" href="#projects" data-hint="Meet my robots and prototypes.">
+            <span class="sign"><img src="assets/pixel/robot.svg" alt="" />Projects</span>
+          </a>
+          <a class="place skills" href="#skills" data-hint="Take a look inside my toolkit.">
+            <span class="sign"><img src="assets/pixel/skills.svg" alt="" />Skills</span>
+          </a>
+          <a class="place services" href="services.html" data-hint="Get help with your next build.">
+            <span class="sign"><img src="assets/pixel/service.svg" alt="" />Services</span>
+          </a>
+          <a class="place prints" href="#prints" data-hint="See what’s come off my printer.">
+            <span class="sign"><img src="assets/pixel/cube.svg" alt="" />3D Prints</span>
+          </a>
+          <a class="place contact" href="about.html#contact" data-hint="Send me a note at the post office.">
+            <span class="sign"><img src="assets/pixel/letter.svg" alt="" />Contact</span>
+          </a>
+          <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+            <!-- Remove the cat sprite sheet's purple colour key. -->
+            <filter id="sprite-key" color-interpolation-filters="sRGB">
+              <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 -4 2 0"/>
+            </filter>
+          </svg>
+          <div class="residents" aria-hidden="true">
+            <span class="sprite maker"><img src="assets/pixel/maker.svg" alt="" /></span>
+            <span class="sprite buddi"><img src="assets/pixel/buddi.svg" alt="" /></span>
+            <span class="sprite neighbour"><img src="assets/pixel/villager.svg" alt="" /></span>
+            <span class="sprite visitor"><img src="assets/pixel/visitor.svg" alt="" /></span>
+            <span class="sprite cat"><img src="assets/catwalkx2.gif" alt="" /></span>
+            <i class="glint"></i><i class="glint"></i><i class="glint"></i>
           </div>
-          <figure class="hero-showcase">
-            <img src="assets/electronics-workbench.jpg" alt="Microcontrollers, motor-control boards, a servo, and prototyping components arranged on a cutting mat" fetchpriority="high" />
-            <figcaption>From the workbench <span>Design. Build. Test. Repeat.</span></figcaption>
-          </figure>
+        </nav>
+        <button class="dialogue panel" type="button" title="Next message">
+          <img src="assets/ethan.png" class="portrait" width="112" height="112" alt="" />
+          <span class="speech">
+            <strong>Ethan</strong>
+            <span class="message" aria-live="polite">Hey! I build robots and 3D prints.<br />Pick a building to explore.</span>
+          </span>
+          <img class="advance" src="assets/pixel/arrow.svg" width="20" height="14" alt="Next message" />
+        </button>
+      </section>
+      <section id="projects" class="container section">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Robotics lab</p>
+            <h2>Projects</h2>
+          </div>
+          <p>
+            A mix of personal robotics, electronic builds, and iterative prototypes.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article
+            class="card clickable"
+            data-title="Buddi"
+            data-desc="Desk bot companion with expressive interaction."
+            data-stage="Prototype"
+            data-tools="ESP32, OLED, CAD"
+            data-problem="Create a compact robotic companion platform that could express simple emotions, sit comfortably on a desk, and leave room for future interaction work."
+            data-role="Concept, CAD direction, electronics planning, embedded control approach, physical prototyping, and iteration planning."
+            data-decisions="Kept the form factor desk-friendly|Used an OLED display for clear expressive feedback|Designed the platform around future modular attachments|Prioritised room for iteration over a one-off final shell"
+            data-learned="Small robots need careful internal space planning|Display placement changes the perceived personality of the product|Mechanical access is important when electronics are still evolving"
+            data-outcome="Built as a compact companion robot platform for testing expressive interaction, modular attachments, and future expansion."
+            data-details="Key details:
+- ESP32-based control
+- OLED display for facial expressions
+- Compact desk-friendly form factor
+- Modular magnetic attachments
+- Designed for future expansion and interaction"
+            data-image="assets/buddi.jpg"
+            data-images="assets/buddi.jpg|assets/buddi2.jpg"
+          >
+            <div class="collectible-header"><h3>Buddi</h3></div><div class="thumb">
+              <img src="assets/buddi.jpg" alt="Buddi thumbnail" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Robotics</p>
+              <p>Desk bot companion with expressive interaction and future expansion in mind.</p>
+            </div>
+          </article>
+
+          <article
+            class="card clickable"
+            data-title="Hivemind"
+            data-desc="Lightweight Linux server built from a stripped laptop motherboard."
+            data-stage="Working server build"
+            data-tools="Linux, laptop motherboard, CAD, 3D printing, local Llama"
+            data-problem="Turn an old laptop motherboard into a lightweight always-available server that can act as the main compute point for future robotics and software projects."
+            data-role="Laptop teardown, CAD enclosure design, 3D printed casing, Linux setup, remote access configuration, and planning the Buddi connection."
+            data-decisions="Stripped the laptop down to the motherboard|Built a 3D modelled casing around the hardware|Ran Linux for remote access and project hosting|Designed it as the central compute point for future builds|Planned a Buddi connection for locally hosted Llama personality features"
+            data-learned="Repurposed laptop hardware can become a useful project server|Cooling and port access matter when designing a custom enclosure|Local AI hosting needs more compute than small robots can carry onboard|Remote access makes the server useful without needing a dedicated screen"
+            data-outcome="Hivemind now acts as a lightweight Linux server for future projects, with remote access and a planned connection to Buddi so a locally hosted Llama model can give the robot higher-level personality features."
+            data-details="Key details:
+- Stripped old laptop down to its motherboard
+- Custom 3D modelled and printed casing
+- Runs Linux as a lightweight project server
+- Accessible remotely
+- Designed as the main compute point for future projects
+- Supports planned Buddi connection through a locally hosted Llama model"
+            data-image="assets/hivemind-1.jpg"
+            data-images="assets/hivemind-1.jpg|assets/hivemind-2.jpg"
+            data-image-fit="contain"
+          >
+            <div class="collectible-header"><h3>Hivemind</h3></div><div class="thumb">
+              <img src="assets/hivemind-1.jpg" alt="Hivemind lightweight Linux server casing" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Linux server</p>
+              <p>Repurposed laptop motherboard in a custom printed case, running Linux for remote project hosting.</p>
+            </div>
+          </article>
+
+          <article
+            class="card clickable"
+            data-title="Magic Mouse"
+            data-desc="Custom single-click mouse using an ESP and copper touch pads."
+            data-stage="Working prototype"
+            data-tools="ESP, Bambu Lab mouse PCB, copper pads"
+            data-problem="Recreate normal mouse behaviour with a custom shell, a single physical clicker, and copper pads that can trigger artificial mouse input signals."
+            data-role="Electronics integration, mouse PCB adaptation, wiring, input testing, enclosure work, and behaviour tuning."
+            data-decisions="Latched an ESP onto the Bambu Lab mouse PCB|Used copper pads to replicate normal mouse input behaviour|Kept the control surface simple with one main clicker|Designed the build so the electronics remain accessible for testing"
+            data-learned="Mouse inputs need clean, repeatable signal behaviour|Small enclosures make wiring and access planning important|Copper touch pads can stand in for conventional controls when the input logic is tuned carefully"
+            data-outcome="Built as a custom mouse prototype that combines a Bambu Lab mouse PCB, ESP-based input generation, copper pads, and a simplified click mechanism."
+            data-details="Key details:
+- ESP generates artificial mouse input signals
+- Bambu Lab mouse PCB used as the base
+- Single physical clicker
+- Copper pads replicate normal mouse behaviour
+- Custom enclosure with accessible internal electronics"
+            data-image="assets/magic-mouse.jpeg"
+            data-images="assets/magic-mouse.jpeg|assets/magic-mouse-internals.jpeg"
+          >
+            <div class="collectible-header"><h3>Magic Mouse</h3></div><div class="thumb">
+              <img src="assets/magic-mouse.jpeg" alt="Magic Mouse custom mouse prototype" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Electronics prototype</p>
+              <p>Custom mouse build using an ESP, Bambu Lab mouse PCB, copper pads, and a single clicker.</p>
+            </div>
+          </article>
+
+          <article
+            class="card clickable"
+            data-title="Panzer"
+            data-desc="Tracked robot platform prototype."
+            data-stage="Prototype"
+            data-tools="CAD, tracks, gearing"
+            data-problem="Explore a compact tracked platform with enough stability and torque for future robotic development."
+            data-role="Mechanical prototyping, chassis layout, track tension iteration, and build evaluation."
+            data-decisions="Focused on a compact tracked footprint|Prioritised torque and stability|Added modular mounting points for later hardware|Iterated around gearing and track tension"
+            data-learned="Weight distribution strongly affects tracked movement|Small mechanical changes can have large reliability effects|Modular mounting makes future testing easier"
+            data-outcome="Used to explore compact tracked movement, chassis stability, and mechanical trade-offs around gearing and weight distribution."
+            data-details="Key details:
+- Compact tracked chassis
+- Focus on torque and stability
+- Modular mounting points
+- Iterated gearing and track tension
+- Lessons learned: weight distribution is critical"
+            data-image="assets/panzer.jpg"
+          >
+            <div class="collectible-header"><h3>Panzer</h3></div><div class="thumb">
+              <img src="assets/panzer.jpg" alt="Panzer project thumbnail" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Mobile robotics</p>
+              <p>Tracked prototype focused on torque, stability, and mechanical iteration.</p>
+            </div>
+          </article>
+
+          <article
+            class="card clickable"
+            data-title="Cat Mood Lamp"
+            data-desc="Decorative lamp with expressive design."
+            data-stage="Finished build"
+            data-tools="3D printing, LEDs, CAD"
+            data-problem="Create a decorative product-style print that combines character, lighting, and clean fabrication."
+            data-role="Form development, 3D print preparation, LED diffusion thinking, and finish refinement."
+            data-decisions="Used a diffused lighting approach|Focused on the housing as a finished object|Balanced aesthetics with print quality"
+            data-learned="Lighting changes how a printed object is perceived|Surface finish matters more on decorative products|Simple electronics can elevate a static print"
+            data-outcome="A decorative print that combines lighting, surface finish, and character-led product design."
+            data-details="Key details:
+- 3D printed housing
+- Diffused LED lighting
+- Designed for ambient lighting
+- Focus on aesthetics and print quality"
+            data-image="assets/catMoodLamp.jpg"
+          >
+            <div class="collectible-header"><h3>Cat Mood Lamp</h3></div><div class="thumb">
+              <img src="assets/catMoodLamp.jpg" alt="Cat Mood Lamp thumbnail" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Product design</p>
+              <p>Decorative printed lamp exploring form, lighting, and surface finish.</p>
+            </div>
+          </article>
+
+          <article
+            class="card clickable"
+            data-title="Robot Claw v1"
+            data-desc="First iteration of a servo-driven robotic claw."
+            data-stage="Iteration 1"
+            data-tools="Servo, CAD, 3D printing"
+            data-problem="Test a simple servo-driven gripping mechanism and understand the first mechanical weak points."
+            data-role="Mechanism layout, CAD modelling, 3D printing, servo integration, and test evaluation."
+            data-decisions="Used single-servo actuation|Kept the geometry simple|Treated the first version as a learning prototype"
+            data-learned="First prototypes should expose weaknesses quickly|Grip reliability depends on geometry as much as force|Printed mechanisms need generous tolerance planning"
+            data-outcome="An early mechanical test that helped identify geometry and strength improvements for the next version."
+            data-details="Key details:
+- Fully 3D printed
+- Single servo actuation
+- Focused on mechanical simplicity
+- Identified structural weaknesses"
+            data-image="assets/clawV1.jpg"
+          >
+            <div class="collectible-header"><h3>Robot Claw v1</h3></div><div class="thumb">
+              <img src="assets/clawV1.jpg" alt="Robot Claw v1 thumbnail" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Mechanical design</p>
+              <p>Early servo-driven claw focused on simplicity and learning through testing.</p>
+            </div>
+          </article>
+
+          <article
+            class="card clickable"
+            data-title="Robot Claw v2"
+            data-desc="Improved version of the robotic claw."
+            data-stage="Iteration 2"
+            data-tools="Servo, CAD, 3D printing"
+            data-problem="Improve the first claw design by strengthening the geometry and making the grip more reliable."
+            data-role="Design iteration, geometry refinement, servo placement updates, and prototype comparison."
+            data-decisions="Strengthened the claw structure|Improved servo placement|Refined grip surfaces based on v1 results"
+            data-learned="Iteration is faster when the first version is documented|Small geometry changes can improve reliability|A stronger mechanism still needs careful packaging"
+            data-outcome="A refined version focused on stronger geometry, better grip reliability, and cleaner servo placement."
+            data-details="Key details:
+- Stronger geometry
+- Improved grip reliability
+- Refined servo placement
+- Based on lessons from v1"
+            data-image="assets/clawV2.jpg"
+          >
+            <div class="collectible-header"><h3>Robot Claw v2</h3></div><div class="thumb">
+              <img src="assets/clawV2.jpg" alt="Robot Claw v2 thumbnail" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Iteration</p>
+              <p>Refined claw geometry with improved grip reliability and stronger structure.</p>
+            </div>
+          </article>
         </div>
       </section>
-      <div class="discipline-bar">
-        <div class="container">
-          <span>Ideas into working prototypes</span>
-          <a href="#skills">Robotics</a><a href="#skills">CAD &amp; design</a><a href="#skills">Electronics</a><a href="#prints">3D printing</a>
-        </div>
-      </div>
 
       <section id="case-study" class="container section case-study-section">
         <div class="section-heading split">
@@ -149,230 +389,11 @@
         </article>
       </section>
 
-      <section id="projects" class="container section">
-        <div class="section-heading split">
-          <div>
-            <p class="eyebrow">Selected work</p>
-            <h2>Projects</h2>
-          </div>
-          <p>
-            A mix of personal robotics, electronic builds, and iterative prototypes.
-          </p>
-        </div>
-
-        <div class="project-grid">
-          <article
-            class="card clickable"
-            data-title="Buddi"
-            data-desc="Desk bot companion with expressive interaction."
-            data-stage="Prototype"
-            data-tools="ESP32, OLED, CAD"
-            data-problem="Create a compact robotic companion platform that could express simple emotions, sit comfortably on a desk, and leave room for future interaction work."
-            data-role="Concept, CAD direction, electronics planning, embedded control approach, physical prototyping, and iteration planning."
-            data-decisions="Kept the form factor desk-friendly|Used an OLED display for clear expressive feedback|Designed the platform around future modular attachments|Prioritised room for iteration over a one-off final shell"
-            data-learned="Small robots need careful internal space planning|Display placement changes the perceived personality of the product|Mechanical access is important when electronics are still evolving"
-            data-outcome="Built as a compact companion robot platform for testing expressive interaction, modular attachments, and future expansion."
-            data-details="Key details:
-- ESP32-based control
-- OLED display for facial expressions
-- Compact desk-friendly form factor
-- Modular magnetic attachments
-- Designed for future expansion and interaction"
-            data-image="assets/buddi.jpg"
-            data-images="assets/buddi.jpg|assets/buddi2.jpg"
-          >
-            <div class="thumb">
-              <img src="assets/buddi.jpg" alt="Buddi thumbnail" loading="lazy" />
-            </div>
-            <div class="card-body">
-              <p class="card-kicker">Robotics</p>
-              <h3>Buddi</h3>
-              <p>Desk bot companion with expressive interaction and future expansion in mind.</p>
-            </div>
-          </article>
-
-          <article
-            class="card clickable"
-            data-title="Hivemind"
-            data-desc="Lightweight Linux server built from a stripped laptop motherboard."
-            data-stage="Working server build"
-            data-tools="Linux, laptop motherboard, CAD, 3D printing, local Llama"
-            data-problem="Turn an old laptop motherboard into a lightweight always-available server that can act as the main compute point for future robotics and software projects."
-            data-role="Laptop teardown, CAD enclosure design, 3D printed casing, Linux setup, remote access configuration, and planning the Buddi connection."
-            data-decisions="Stripped the laptop down to the motherboard|Built a 3D modelled casing around the hardware|Ran Linux for remote access and project hosting|Designed it as the central compute point for future builds|Planned a Buddi connection for locally hosted Llama personality features"
-            data-learned="Repurposed laptop hardware can become a useful project server|Cooling and port access matter when designing a custom enclosure|Local AI hosting needs more compute than small robots can carry onboard|Remote access makes the server useful without needing a dedicated screen"
-            data-outcome="Hivemind now acts as a lightweight Linux server for future projects, with remote access and a planned connection to Buddi so a locally hosted Llama model can give the robot higher-level personality features."
-            data-details="Key details:
-- Stripped old laptop down to its motherboard
-- Custom 3D modelled and printed casing
-- Runs Linux as a lightweight project server
-- Accessible remotely
-- Designed as the main compute point for future projects
-- Supports planned Buddi connection through a locally hosted Llama model"
-            data-image="assets/hivemind-1.jpg"
-            data-images="assets/hivemind-1.jpg|assets/hivemind-2.jpg"
-            data-image-fit="contain"
-          >
-            <div class="thumb">
-              <img src="assets/hivemind-1.jpg" alt="Hivemind lightweight Linux server casing" loading="lazy" />
-            </div>
-            <div class="card-body">
-              <p class="card-kicker">Linux server</p>
-              <h3>Hivemind</h3>
-              <p>Repurposed laptop motherboard in a custom printed case, running Linux for remote project hosting.</p>
-            </div>
-          </article>
-
-          <article
-            class="card clickable"
-            data-title="Magic Mouse"
-            data-desc="Custom single-click mouse using an ESP and copper touch pads."
-            data-stage="Working prototype"
-            data-tools="ESP, Bambu Lab mouse PCB, copper pads"
-            data-problem="Recreate normal mouse behaviour with a custom shell, a single physical clicker, and copper pads that can trigger artificial mouse input signals."
-            data-role="Electronics integration, mouse PCB adaptation, wiring, input testing, enclosure work, and behaviour tuning."
-            data-decisions="Latched an ESP onto the Bambu Lab mouse PCB|Used copper pads to replicate normal mouse input behaviour|Kept the control surface simple with one main clicker|Designed the build so the electronics remain accessible for testing"
-            data-learned="Mouse inputs need clean, repeatable signal behaviour|Small enclosures make wiring and access planning important|Copper touch pads can stand in for conventional controls when the input logic is tuned carefully"
-            data-outcome="Built as a custom mouse prototype that combines a Bambu Lab mouse PCB, ESP-based input generation, copper pads, and a simplified click mechanism."
-            data-details="Key details:
-- ESP generates artificial mouse input signals
-- Bambu Lab mouse PCB used as the base
-- Single physical clicker
-- Copper pads replicate normal mouse behaviour
-- Custom enclosure with accessible internal electronics"
-            data-image="assets/magic-mouse.jpeg"
-            data-images="assets/magic-mouse.jpeg|assets/magic-mouse-internals.jpeg"
-          >
-            <div class="thumb">
-              <img src="assets/magic-mouse.jpeg" alt="Magic Mouse custom mouse prototype" loading="lazy" />
-            </div>
-            <div class="card-body">
-              <p class="card-kicker">Electronics prototype</p>
-              <h3>Magic Mouse</h3>
-              <p>Custom mouse build using an ESP, Bambu Lab mouse PCB, copper pads, and a single clicker.</p>
-            </div>
-          </article>
-
-          <article
-            class="card clickable"
-            data-title="Panzer"
-            data-desc="Tracked robot platform prototype."
-            data-stage="Prototype"
-            data-tools="CAD, tracks, gearing"
-            data-problem="Explore a compact tracked platform with enough stability and torque for future robotic development."
-            data-role="Mechanical prototyping, chassis layout, track tension iteration, and build evaluation."
-            data-decisions="Focused on a compact tracked footprint|Prioritised torque and stability|Added modular mounting points for later hardware|Iterated around gearing and track tension"
-            data-learned="Weight distribution strongly affects tracked movement|Small mechanical changes can have large reliability effects|Modular mounting makes future testing easier"
-            data-outcome="Used to explore compact tracked movement, chassis stability, and mechanical trade-offs around gearing and weight distribution."
-            data-details="Key details:
-- Compact tracked chassis
-- Focus on torque and stability
-- Modular mounting points
-- Iterated gearing and track tension
-- Lessons learned: weight distribution is critical"
-            data-image="assets/panzer.jpg"
-          >
-            <div class="thumb">
-              <img src="assets/panzer.jpg" alt="Panzer project thumbnail" loading="lazy" />
-            </div>
-            <div class="card-body">
-              <p class="card-kicker">Mobile robotics</p>
-              <h3>Panzer</h3>
-              <p>Tracked prototype focused on torque, stability, and mechanical iteration.</p>
-            </div>
-          </article>
-
-          <article
-            class="card clickable"
-            data-title="Cat Mood Lamp"
-            data-desc="Decorative lamp with expressive design."
-            data-stage="Finished build"
-            data-tools="3D printing, LEDs, CAD"
-            data-problem="Create a decorative product-style print that combines character, lighting, and clean fabrication."
-            data-role="Form development, 3D print preparation, LED diffusion thinking, and finish refinement."
-            data-decisions="Used a diffused lighting approach|Focused on the housing as a finished object|Balanced aesthetics with print quality"
-            data-learned="Lighting changes how a printed object is perceived|Surface finish matters more on decorative products|Simple electronics can elevate a static print"
-            data-outcome="A decorative print that combines lighting, surface finish, and character-led product design."
-            data-details="Key details:
-- 3D printed housing
-- Diffused LED lighting
-- Designed for ambient lighting
-- Focus on aesthetics and print quality"
-            data-image="assets/catMoodLamp.jpg"
-          >
-            <div class="thumb">
-              <img src="assets/catMoodLamp.jpg" alt="Cat Mood Lamp thumbnail" loading="lazy" />
-            </div>
-            <div class="card-body">
-              <p class="card-kicker">Product design</p>
-              <h3>Cat Mood Lamp</h3>
-              <p>Decorative printed lamp exploring form, lighting, and surface finish.</p>
-            </div>
-          </article>
-
-          <article
-            class="card clickable"
-            data-title="Robot Claw v1"
-            data-desc="First iteration of a servo-driven robotic claw."
-            data-stage="Iteration 1"
-            data-tools="Servo, CAD, 3D printing"
-            data-problem="Test a simple servo-driven gripping mechanism and understand the first mechanical weak points."
-            data-role="Mechanism layout, CAD modelling, 3D printing, servo integration, and test evaluation."
-            data-decisions="Used single-servo actuation|Kept the geometry simple|Treated the first version as a learning prototype"
-            data-learned="First prototypes should expose weaknesses quickly|Grip reliability depends on geometry as much as force|Printed mechanisms need generous tolerance planning"
-            data-outcome="An early mechanical test that helped identify geometry and strength improvements for the next version."
-            data-details="Key details:
-- Fully 3D printed
-- Single servo actuation
-- Focused on mechanical simplicity
-- Identified structural weaknesses"
-            data-image="assets/clawV1.jpg"
-          >
-            <div class="thumb">
-              <img src="assets/clawV1.jpg" alt="Robot Claw v1 thumbnail" loading="lazy" />
-            </div>
-            <div class="card-body">
-              <p class="card-kicker">Mechanical design</p>
-              <h3>Robot Claw v1</h3>
-              <p>Early servo-driven claw focused on simplicity and learning through testing.</p>
-            </div>
-          </article>
-
-          <article
-            class="card clickable"
-            data-title="Robot Claw v2"
-            data-desc="Improved version of the robotic claw."
-            data-stage="Iteration 2"
-            data-tools="Servo, CAD, 3D printing"
-            data-problem="Improve the first claw design by strengthening the geometry and making the grip more reliable."
-            data-role="Design iteration, geometry refinement, servo placement updates, and prototype comparison."
-            data-decisions="Strengthened the claw structure|Improved servo placement|Refined grip surfaces based on v1 results"
-            data-learned="Iteration is faster when the first version is documented|Small geometry changes can improve reliability|A stronger mechanism still needs careful packaging"
-            data-outcome="A refined version focused on stronger geometry, better grip reliability, and cleaner servo placement."
-            data-details="Key details:
-- Stronger geometry
-- Improved grip reliability
-- Refined servo placement
-- Based on lessons from v1"
-            data-image="assets/clawV2.jpg"
-          >
-            <div class="thumb">
-              <img src="assets/clawV2.jpg" alt="Robot Claw v2 thumbnail" loading="lazy" />
-            </div>
-            <div class="card-body">
-              <p class="card-kicker">Iteration</p>
-              <h3>Robot Claw v2</h3>
-              <p>Refined claw geometry with improved grip reliability and stronger structure.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
       <section id="prints" class="container section">
         <div class="section-heading split">
           <div>
             <p class="eyebrow">Fabrication notes</p>
-            <h2>Printed Parts</h2>
+            <h2>3D Prints</h2>
           </div>
           <p>
             Small functional and decorative prints showing practical CAD and print preparation.
@@ -401,12 +422,11 @@
             data-images="assets/e-shell-laptop.jpg|assets/e-shell-cad.png|assets/e-shell-ssd.jpg"
             data-image-fit="contain"
           >
-            <div class="thumb">
+            <div class="collectible-header"><h3>E-Shell</h3></div><div class="thumb">
               <img src="assets/e-shell-laptop.jpg" alt="E-Shell attachment system fitted to the back of a laptop" loading="lazy" />
             </div>
             <div class="card-body">
               <p class="card-kicker">Modular laptop system</p>
-              <h3>E-Shell</h3>
               <p>
                 An attachable, customisable layer for the back of a laptop, with a secure mechanical
                 locking grid for SSD holders, mouse docks, cable organisers, USB hubs, and future modules.
@@ -433,12 +453,11 @@
 - Focus on practical, everyday use"
             data-image="assets/clamp.png"
           >
-            <div class="thumb">
+            <div class="collectible-header"><h3>Desk Clamp</h3></div><div class="thumb">
               <img src="assets/clamp.png" alt="Desk Clamp" loading="lazy" />
             </div>
             <div class="card-body">
               <p class="card-kicker">Functional print</p>
-              <h3>Clamp</h3>
               <p>Practical printed clamp designed around strength and reliable fabrication.</p>
             </div>
           </article>
@@ -462,12 +481,11 @@
 - Suitable for display or gifting"
             data-image="assets/rose.jpg"
           >
-            <div class="thumb">
+            <div class="collectible-header"><h3>Rose</h3></div><div class="thumb">
               <img src="assets/rose.jpg" alt="Rose" loading="lazy" />
             </div>
             <div class="card-body">
               <p class="card-kicker">Decorative print</p>
-              <h3>Rose</h3>
               <p>Clean display print with a focus on form and surface finish.</p>
             </div>
           </article>
@@ -491,56 +509,24 @@
 - Easily customisable"
             data-image="assets/keychain.jpg"
           >
-            <div class="thumb">
+            <div class="collectible-header"><h3>Keychain</h3></div><div class="thumb">
               <img src="assets/keychain.jpg" alt="Keychain" loading="lazy" />
             </div>
             <div class="card-body">
               <p class="card-kicker">Accessory</p>
-              <h3>Keychain</h3>
               <p>Compact printed accessory designed for quick, durable production.</p>
             </div>
-          </article>
-        </div>
-      </section>
-      <section id="capabilities" class="container section capabilities-section">
-        <div class="section-heading split">
-          <div>
-            <p class="eyebrow">What I can do</p>
-            <h2>Engineering support from idea to prototype.</h2>
-          </div>
-          <p>
-            I combine CAD, electronics, robotics, software, and 3D printing to turn early concepts
-            into testable physical builds.
-          </p>
-        </div>
-
-        <div class="capability-grid">
-          <article>
-            <h3>Robotics Prototypes</h3>
-            <p>Small robotic platforms, mechanisms, expressive devices, and proof-of-concept builds.</p>
-          </article>
-          <article>
-            <h3>CAD and Mechanical Design</h3>
-            <p>Parts, enclosures, brackets, mounts, mechanisms, and designs prepared for fabrication.</p>
-          </article>
-          <article>
-            <h3>Electronics Prototyping</h3>
-            <p>Microcontroller projects, sensor integration, wiring plans, test circuits, and iteration support.</p>
-          </article>
-          <article>
-            <h3>Software Development</h3>
-            <p>Embedded logic, control behaviour, web tools, project interfaces, and build documentation.</p>
           </article>
         </div>
       </section>
       <section id="skills" class="container section skills-section">
         <div class="section-heading split">
           <div>
-            <p class="eyebrow">Skills and tools</p>
-            <h2>The tools behind the work.</h2>
+            <p class="eyebrow">Inside the studio</p>
+            <h2>Skills and tools</h2>
           </div>
           <p>
-            The core skills are supported by practical tools, build processes, and hands-on testing.
+            From modelling the first enclosure to testing the final circuit, these are the tools I use.
           </p>
         </div>
 
@@ -572,6 +558,37 @@
         </div>
       </section>
 
+      <section id="capabilities" class="container section capabilities-section">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">What I can do</p>
+            <h2>Engineering support from idea to prototype.</h2>
+          </div>
+          <p>
+            I combine CAD, electronics, robotics, software, and 3D printing to turn early concepts
+            into testable physical builds.
+          </p>
+        </div>
+
+        <div class="capability-grid">
+          <article>
+            <h3>Robotics Prototypes</h3>
+            <p>Small robotic platforms, mechanisms, expressive devices, and proof-of-concept builds.</p>
+          </article>
+          <article>
+            <h3>CAD and Mechanical Design</h3>
+            <p>Parts, enclosures, brackets, mounts, mechanisms, and designs prepared for fabrication.</p>
+          </article>
+          <article>
+            <h3>Electronics Prototyping</h3>
+            <p>Microcontroller projects, sensor integration, wiring plans, test circuits, and iteration support.</p>
+          </article>
+          <article>
+            <h3>Software Development</h3>
+            <p>Embedded logic, control behaviour, web tools, project interfaces, and build documentation.</p>
+          </article>
+        </div>
+      </section>
       <section id="services-preview" class="container section services-preview">
         <div class="section-heading split">
           <div>
@@ -635,12 +652,12 @@
       <div class="modal-backdrop" data-close="true"></div>
 
       <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-        <button class="modal-close" aria-label="Close popup" data-close="true">x</button>
+        <button class="modal-close" aria-label="Close project" data-close="true">×</button>
 
         <div class="modal-content">
           <div class="modal-image-wrap" id="modalImageWrap">
             <img id="modalImage" alt="" />
-            <div class="modal-placeholder" id="modalPlaceholder">Image placeholder</div>
+            <div class="modal-placeholder" id="modalPlaceholder">Image unavailable</div>
             <div class="modal-gallery" id="modalGallery" aria-label="Project images"></div>
           </div>
 
@@ -691,5 +708,6 @@
     </div>
 
     <script src="script.js"></script>
+    <script src="region.js"></script>
   </body>
 </html>

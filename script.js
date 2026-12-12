@@ -11,9 +11,14 @@ if (navToggle && navigation) {
   const setMenu = (open) => {
     navigation.classList.toggle("is-open", open);
     navToggle.setAttribute("aria-expanded", String(open));
-    navToggle.querySelector("span").textContent = open ? "−" : "+";
   };
   navToggle.addEventListener("click", () => setMenu(navToggle.getAttribute("aria-expanded") !== "true"));
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest(".nav-toggle, .nav-links")) setMenu(false);
+  });
+  document.addEventListener("focusin", (event) => {
+    if (!event.target.closest(".nav-toggle, .nav-links")) setMenu(false);
+  });
   navigation.addEventListener("click", (event) => {
     if (event.target.closest("a")) setMenu(false);
   });

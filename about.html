@@ -8,41 +8,43 @@
       name="description"
       content="Meet Ethan, the maker behind E-Creates, a robotics, CAD, electronics, software, and 3D printing portfolio."
     />
-    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
-    <link rel="apple-touch-icon" sizes="192x192" href="/assets/favicon-192.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="assets/favicon-192.png" />
     <script src="theme.js"></script>
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="region.css" />
   </head>
 
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
-      <div class="container nav">
-        <a class="logo" href="index.html" aria-label="E-Creates Home">
-          <img src="assets/ec.png" alt="E-Creates logo" class="logo-img" />
-          <span>E-Creates</span>
+      <div class="nav">
+        <a class="location panel" href="index.html" aria-label="E-Creates Village home">
+          <img src="assets/pixel/grove.svg" width="40" height="40" alt="" />
+          E-Creates Village
         </a>
-
         <div class="nav-actions">
-          <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme" hidden>
-            <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13.5A8.5 8.5 0 0 1 10.5 3.5 8.5 8.5 0 1 0 20.5 13.5Z" /></svg>
-            <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" /></svg>
+          <button class="sound-toggle panel" type="button" aria-label="Sound effects" title="Turn on sound effects" aria-pressed="false" hidden></button>
+          <button class="theme-toggle panel" type="button" aria-label="Switch to dark theme" hidden></button>
+          <button class="nav-toggle panel" type="button" aria-expanded="false" aria-controls="primary-navigation" hidden>
+            <img src="assets/pixel/backpack.svg" width="26" height="26" alt="" /> Menu
           </button>
-          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" hidden>Menu <span aria-hidden="true">+</span></button>
         </div>
-        <nav class="nav-links" id="primary-navigation" aria-label="Primary">
-          <a href="index.html#projects">Projects</a>
-          <a href="index.html#prints">3D Prints</a>
-          <a href="services.html">Services</a>
-          <a href="about.html" aria-current="page">About</a>
-          <a class="nav-contact" href="about.html#contact">Get in touch <span aria-hidden="true">&rarr;</span></a>
+        <nav class="nav-links panel" id="primary-navigation" aria-label="Village menu">
+          <a href="index.html"><img src="assets/pixel/grove.svg" alt="" />Village map</a>
+          <a href="about.html"><img src="assets/pixel/face.svg" alt="" />About</a>
+          <a href="index.html#projects"><img src="assets/pixel/robot.svg" alt="" />Projects</a>
+          <a href="index.html#skills"><img src="assets/pixel/skills.svg" alt="" />Skills</a>
+          <a href="services.html"><img src="assets/pixel/service.svg" alt="" />Services</a>
+          <a href="index.html#prints"><img src="assets/pixel/cube.svg" alt="" />3D Prints</a>
+          <a href="about.html#contact"><img src="assets/pixel/letter.svg" alt="" />Contact</a>
         </nav>
       </div>
     </header>
 
     <main id="main-content" class="container section prototype-page">
-      <section class="about-top">
+      <section class="about-top" id="about">
         <div class="about-copy">
           <p class="eyebrow">Maker profile</p>
           <h1 class="page-title">Engineer, maker, and robotics student.</h1>
@@ -58,6 +60,7 @@
             skills. I enjoy making things that move, testing what works, and improving each version
             until it feels more robust and useful.
           </p>
+          <a class="btn primary" href="#contact">Contact me</a>
         </div>
 
         <div class="about-photo">
@@ -66,7 +69,7 @@
       </section>
 
       <section id="contact" class="contact-section">
-        <p class="eyebrow">Contact</p>
+        <p class="eyebrow">Village post office</p>
         <h2 class="section-title">Contact me</h2>
 
         <form class="contact-form" action="https://formspree.io/f/xojqopka" method="POST">
@@ -101,7 +104,7 @@
             </div>
 
             <div class="full">
-              <button class="btn primary full" type="submit">Submit</button>
+              <button class="btn primary full" type="submit">Send message</button>
             </div>
           </div>
         </form>
@@ -113,5 +116,6 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="region.js"></script>
   </body>
 </html>
